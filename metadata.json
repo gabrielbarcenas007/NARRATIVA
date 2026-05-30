@@ -1,0 +1,6 @@
+{
+  "name": "Genette Master: Narratología Jeopardy",
+  "description": "Una aplicación gamificada interactiva sobre la narratología de Gérard Genette, con tablero Jeopardy, motor adaptativo de dificultad y panel docente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
